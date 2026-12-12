@@ -8,7 +8,7 @@ The bot's code is not public. This repository holds only this page.
 
 ### Ranked board
 
-One bot message in one channel of our Discord server, updated every 30 minutes. It lists only members who chose to link their own Ubisoft name to the bot.
+Bot messages in one channel of our Discord server, updated every 30 minutes. They list only members who chose to link their own Ubisoft name to the bot.
 
 ```
 R6 ranked board · Vital Signal
@@ -22,11 +22,13 @@ Not placed yet: Example_D
 Powered by stats.cc
 ```
 
-Rank, RP, K/D and W-L are for the current ranked season. The streak is worked out by the bot from one update to the next. The names above are made up.
+Rank, RP, K/D and W-L are for the current ranked season. The names above are made up.
 
 ### Player lookup
 
 Any member can look up one Rainbow Six Siege player by platform and username. The card is shown only to the member who asked, and it is not stored.
+
+The look-up card also shows how a player's figures changed from season to season.
 
 ```
 Example_B (PC)
@@ -47,12 +49,12 @@ Lookups are limited to 10 per member and 20 for the whole server each day.
 ## Data
 
 - **Source.** All Rainbow Six Siege data comes from the stats.cc API. The bot does not scrape any website.
-- **What we keep.** For members on the board: their platform, Ubisoft name, stats.cc profile id, and the game figures the bot shows (today: ranked and unranked, current season). We store only what the bot shows; the rest of what the API returns is not kept.
+- **What we keep.** For members on the board: their platform, Ubisoft name, stats.cc profile id, and the game figures the bot shows. We store only what the bot shows; the rest of what the API returns is not kept.
 - **Where.** In the bot's encrypted member storage. It is not shared with anyone.
 - **Lookups.** Not stored.
 - **Hidden profiles.** If a player hides their stats.cc profile, the bot stops showing it, and removes its copy within 24 hours.
 - **Removal.** A member can unlink at any time, or use the bot's delete command, and their data is removed. All data of members who leave our Discord server, including their linked Ubisoft name and the stats.cc figures shown on the board, is deleted automatically within 24 hours.
-- **Not done.** We do not track players outside our members, build histories of looked-up players, or sell or pass on any data.
+- **Not done.** We do not follow players outside our members over time, build histories of looked-up players, or sell or pass on any data.
 
 ## Credit
 
